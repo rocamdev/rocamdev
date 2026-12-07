@@ -21,6 +21,50 @@
 <code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg"></code>
 <code><img height="30" src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg"></code>
 
+
+#### Ferramentas que utilizo na minha operação
+
+**Desenvolvimento e programação com IA**
+
+<p>
+  <img src="./assets/tools/claude-code.svg" alt="Claude Code" height="28" />
+  <img src="./assets/tools/vs-code.svg" alt="VS Code" height="28" />
+  <img src="./assets/tools/antigravity.svg" alt="Antigravity" height="28" />
+  <img src="./assets/tools/codex.svg" alt="Codex" height="28" />
+</p>
+
+**Inteligência artificial e criação generativa**
+
+<p>
+  <img src="./assets/tools/gemini.svg" alt="Gemini" height="28" />
+  <img src="./assets/tools/chatgpt.svg" alt="ChatGPT" height="28" />
+  <img src="./assets/tools/adobe-firefly.svg" alt="Adobe Firefly" height="28" />
+  <img src="./assets/tools/suno-ai.svg" alt="Suno AI" height="28" />
+  <img src="./assets/tools/meta-ai.svg" alt="Meta AI" height="28" />
+</p>
+
+**Design e produção criativa**
+
+<p>
+  <img src="./assets/tools/adobe-creative-cloud.svg" alt="Adobe Creative Cloud" height="28" />
+</p>
+
+**Mídia paga e campanhas**
+
+<p>
+  <img src="./assets/tools/meta-ads.svg" alt="Meta Ads" height="28" />
+  <img src="./assets/tools/google-ads.svg" alt="Google Ads" height="28" />
+</p>
+
+**Automação, web e infraestrutura**
+
+<p>
+  <img src="./assets/tools/n8n.svg" alt="n8n" height="28" />
+  <img src="./assets/tools/make.svg" alt="Make" height="28" />
+  <img src="./assets/tools/wordpress.svg" alt="WordPress" height="28" />
+  <img src="./assets/tools/cloudflare.svg" alt="Cloudflare" height="28" />
+</p>
+
 ---
 
 # Rodolfo Campos

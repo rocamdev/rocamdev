@@ -10,19 +10,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img width="100%" alt="Animação do histórico de contribuições" src="https://raw.githubusercontent.com/rocamdev/rocamdev/output/github-contribution-grid-snake.svg" />
-</p>
-
-<details>
-<summary><strong>Mais estatísticas do GitHub</strong></summary>
-<br />
-<p align="center">
-  <img height="165" alt="Estatísticas de atividade no GitHub" src="https://github-readme-stats.vercel.app/api?username=rocamdev&show_icons=true&count_private=true&hide_border=true&title_color=D0C5EF&icon_color=9796f0&text_color=fbc7d4&bg_color=0d1117" />
-  <img height="165" alt="Linguagens dos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rocamdev&layout=compact&hide_border=true&title_color=D0C5EF&text_color=fbc7d4&bg_color=0d1117" />
-</p>
-</details>
-
 ### Linguagens e ferramentas
 
 <code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"></code>
@@ -30,7 +17,6 @@
 <code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"></code>
 <code><img height="30" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"></code>
 <code><img height="30" src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg"></code>
-<code><img height="30" src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg"></code>
 <code><img height="30" src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg"></code>
 <code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg"></code>
 <code><img height="30" src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg"></code>

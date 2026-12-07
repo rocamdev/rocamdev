@@ -1,3 +1,42 @@
+<img width="100%" alt="Rodolfo Campos — Marketing, Design, Programação e IA" src="https://capsule-render.vercel.app/api?type=waving&color=0:9796f0,100:fbc7d4&height=210&section=header&text=Rodolfo%20Campos&fontSize=36&fontColor=fff&animation=fadeIn&fontAlignY=30&desc=Marketing%20Digital%20%7C%20Design%20%7C%20Programa%C3%A7%C3%A3o%20%7C%20IA&descAlignY=52&descSize=17" />
+
+<p align="center">
+  <img alt="Visitas ao perfil" src="https://komarev.com/ghpvc/?username=rocamdev&color=blueviolet&style=flat-square&label=Visitas+ao+perfil" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/rocamdev#contribution-activity">
+    <img alt="Foguinho de contribuições: total, sequência atual e maior sequência" src="https://streak-stats.demolab.com?user=rocamdev&theme=nightowl&hide_border=true&border_radius=16&locale=pt-br&background=090D13" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="100%" alt="Animação do histórico de contribuições" src="https://raw.githubusercontent.com/rocamdev/rocamdev/output/github-contribution-grid-snake.svg" />
+</p>
+
+<details>
+<summary><strong>Mais estatísticas do GitHub</strong></summary>
+<br />
+<p align="center">
+  <img height="165" alt="Estatísticas de atividade no GitHub" src="https://github-readme-stats.vercel.app/api?username=rocamdev&show_icons=true&count_private=true&hide_border=true&title_color=D0C5EF&icon_color=9796f0&text_color=fbc7d4&bg_color=0d1117" />
+  <img height="165" alt="Linguagens dos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rocamdev&layout=compact&hide_border=true&title_color=D0C5EF&text_color=fbc7d4&bg_color=0d1117" />
+</p>
+</details>
+
+### Linguagens e ferramentas
+
+<code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg"></code>
+<code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"></code>
+<code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"></code>
+<code><img height="30" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg"></code>
+<code><img height="30" src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg"></code>
+<code><img height="30" src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg"></code>
+<code><img height="30" src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg"></code>
+<code><img height="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg"></code>
+<code><img height="30" src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg"></code>
+
+---
+
 # Rodolfo Campos
 
 ### Marketing Digital · Design · Programação · Inteligência Artificial
